@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>K9 Detection School - Working Dogs</title>
     <link href="style.css" rel="stylesheet">
+    <link href="hero.css" rel="stylesheet">
+    <script src="hero.js"></script>
 </head>
 <body>
 
@@ -22,10 +24,16 @@
 
     <!-- Hero-sektion -->
     <section class="hero">
-        <h1>Get started in dog detection</h1>
-        <p>Modern dog training courses using positive reinforcement and scientifically proven methods.</p>
-        <a href="#courses" class="btn">Explore our courses</a>
-    </section>
+        <!-- Background layer moves slowest -->
+         <div class="hero-layer hero-bg" data-speed="0.4"></div>
+
+         <!-- Foreground content moves slightly faster for depth -->
+          <div class="hero-layer hero-content" data-speed="0.15">
+            <h1>Get started in dog detection</h1>
+            <p>Modern dog training courses using positive reinforcement and scientifically proven methods.</p>
+            <p><a href="#courses" class="btn">Explore our courses</a></p>
+          </div>
+    </section>     
 
     <!-- Kursutbud -->
     <section id="courses" class="container">

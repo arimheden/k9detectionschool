@@ -69,11 +69,9 @@
             font-weight: 500;
         }
 
-        /* Hero-sektion */
+        /* Hero-sektion 
         .hero {
             min-height: 500px;
-            background: linear-gradient(rgba(46, 64, 111, 0.85), rgba(0, 0, 0, 0.9)), 
-                        url('https://unsplash.com') center/cover;
             background-color: #000;
             background-image: url("images/dogdetection.png");
             background-repeat: no-repeat;
@@ -99,7 +97,7 @@
             max-width: 600px;
             margin: 0 auto 2rem auto;
             opacity: 0.95;
-        }
+        }*/
 
         .btn {
             display: inline-block;
