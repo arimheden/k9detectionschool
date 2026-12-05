@@ -10,7 +10,7 @@
 		exit;
     }
     else{
-        $secret = '6Le7HD8uAAAAAAm-t__rQSJeyUhodPUsThAMbFGW';
+        $secret = '';
         $response = json_decode(file_get_contents("https://www.google.com/recaptcha/api/siteverify?secret=".$secret."&response=".$captcha."&remoteip=".$_SERVER['REMOTE_ADDR']));
         if($response->{'success'}==false)
         {
